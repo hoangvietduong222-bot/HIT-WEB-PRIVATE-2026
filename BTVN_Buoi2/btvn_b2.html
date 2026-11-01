@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang giới thiệu lớp học Web</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Web private 2026</h1>
+      <p>Cùng học, thực hành và xây dựng trang web đầu tiên của bạn.</p>
+      <nav>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#kien-thuc">Nội dung học</a>
+        <a href="#lich-hoc">Lịch học</a>
+        <a href="#dang-ky">Đăng ký</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="gioi-thieu">
+        <h2>Giới thiệu</h2>
+        <article>
+          <h3>Nội dung tổng quan</h3>
+          <p>
+            Lớp học dành cho những bạn
+            <strong>chưa có kinh nghiệm lập trình Web</strong>.
+          </p>
+          <p>
+            Bạn sẽ <em>tự tay thực hành</em> để hiểu cách tạo một trang web, bắt
+            đầu với <mark>HTML cơ bản</mark>.
+          </p>
+
+          <figure>
+            <img
+              src="anh.PNG"
+              alt="Ba thành phần cơ bản của một trang web"
+              width="300"
+            />
+            <figcaption>Trang web đầu tiên</figcaption>
+          </figure>
+
+          <p>Ba thành phần cơ bản của một trang web.</p>
+        </article>
+      </section>
+
+      <section id="kien-thuc">
+        <h2>Nội dung học</h2>
+        <p>
+          Tham khảo lớp HIT PRIVATE 2026
+          <a
+            href="https://www.facebook.com/groups/1098762829414831/"
+            target="_blank"
+            >tài liệu HTML trên MDN anh Bảo và anh Phước sẽ giúp bạ trở thành
+            vua web=))</a
+          >.
+        </p>
+
+        <ul>
+          <li>HTML: Xây dựng cấu trúc và nội dung trang.</li>
+          <li>CSS: Định dạng giao diện trang.</li>
+          <li>JavaScript: Tạo tương tác trên trang.</li>
+        </ul>
+
+        <h2>Các bước tham gia</h2>
+        <ol>
+          <li>Đọc thông tin và lịch học.</li>
+          <li>Điền biểu mẫu đăng ký.</li>
+          <li>Chuẩn bị laptop và tham gia buổi học đầu tiên.</li>
+        </ol>
+
+        <h3>Thông báo khai giảng</h3>
+        <p>
+          Lịch khai giảng chuyển từ <strong><del>Thứ Ba</del></strong> sang
+          <strong>Thứ Hai</strong>.
+        </p>
+        <p>Hãy đến trước giờ học 15 phút để kiểm tra công cụ.</p>
+      </section>
+
+      <section id="lich-hoc">
+        <h2>Lịch học</h2>
+        <p>Lịch học ba buổi đầu tiên</p>
+        <table border="1" cellpadding="6" cellspacing="0">
+          <thead>
+            <tr>
+              <th>Buổi</th>
+              <th>Nội dung</th>
+              <th>Thời lượng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Cài đặt công cụ và Git</td>
+              <td>2 giờ</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>HTML cơ bản</td>
+              <td>2 giờ</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>CSS cơ bản</td>
+              <td>2 giờ</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2"><strong>Tổng thời lượng</strong></td>
+              <td><strong>6 giờ</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="dang-ky">
+        <h2>Đăng ký tham gia</h2>
+        <p>
+          Biểu mẫu thực hành, chưa có chức năng lưu đăng ký. Hãy dùng dữ liệu
+          giả để thử.
+        </p>
+
+        <form action="#" method="POST">
+          <fieldset class="form-border-bold">
+            <legend>Thông tin học viên</legend>
+
+            <p>
+              <label for="fullname">Họ và tên (bắt buộc):</label><br />
+              <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                required
+                size="30"
+              />
+            </p>
+
+            <p>
+              <label for="email">Email (bắt buộc):</label><br />
+              <input type="email" id="email" name="email" required size="30" />
+            </p>
+
+            <p>
+              <label for="level">Trình độ hiện tại:</label>
+              <select id="level" name="level">
+                <option value="beginner">Mới bắt đầu</option>
+                <option value="basic">Đã biết cơ bản</option>
+              </select>
+            </p>
+          </fieldset>
+
+          <fieldset class="form-border-bold">
+            <legend>Nguyện vọng học tập</legend>
+
+            <p>Ca học mong muốn:</p>
+            <input type="radio" id="shift1" name="shift" value="sang" />
+            <label for="shift1">Buổi sáng</label>
+
+            <input type="radio" id="shift2" name="shift" value="toi" />
+            <label for="shift2">Buổi tối</label>
+
+            <p>
+              <label for="mongmuon">Mong muốn khi tham gia:</label><br />
+              <textarea
+                id="mongmuon"
+                name="mongmuon"
+                rows="4"
+                cols="30"
+              ></textarea>
+            </p>
+
+            <p>
+              <input
+                type="checkbox"
+                id="thuchanh"
+                name="thuchanh"
+                value="yes"
+              />
+              <label for="thuchanh">Tôi muốn tham gia buổi thực hành</label>
+            </p>
+          </fieldset>
+
+          <p>
+            <button type="submit">Đăng ký</button>
+          </p>
+        </form>
+      </section>
+
+      <aside>
+        <h2>Nhắc nhở</h2>
+        <p>Chuẩn bị laptop và cài đặt VS Code trước khi đến lớp.</p>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Người thực hiện: Hoàng Việt Dương</p>
+      <p>Email minh họa: an@example.com</p>
+      <p>&copy; 2026 Lớp học Web. Bài thực hành HTML cơ bản.</p>
+    </footer>
+  </body>
+</html>

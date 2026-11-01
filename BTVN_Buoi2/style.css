@@ -1,0 +1,12 @@
+/* Tùy chỉnh làm đậm khung viền fieldset của form giống ảnh mẫu */
+.form-border-bold {
+  border: 2px solid #000000;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 5px;
+}
