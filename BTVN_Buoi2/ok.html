@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Giới Thiệu Lớp Học Web</title>
+  </head>
+  <body>
+    <!-- 1. Header & Nav -->
+    <header>
+      <h1>Khóa Học Lập Trình Web Cơ Bản</h1>
+      <nav>
+        <ul>
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="#kien-thuc">Kiến thức</a></li>
+          <li><a href="#lich-hoc">Lịch học</a></li>
+          <li><a href="#dang-ky">Đăng ký</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- 2. Main content -->
+    <main>
+      <!-- Phần Giới thiệu -->
+      <section id="gioi-thieu">
+        <h2>Giới thiệu về lớp học</h2>
+        <article>
+          <h3>Chào mừng các bạn đến với thế giới Web</h3>
+          <p>
+            Khóa học này sẽ cung cấp cho bạn những kiến thức
+            <strong>nền tảng vững chắc nhất</strong> về thiết kế web hiện đại.
+            Chúng ta sẽ cùng nhau chinh phục từ những bước
+            <em>cơ bản nhất</em> cho đến khi hoàn thiện một trang web chuyên
+            nghiệp.
+          </p>
+          <p>
+            Hãy <mark>ghi nhớ</mark> rằng thực hành thường xuyên là chìa khóa
+            của thành công!
+          </p>
+
+          <!-- Hình ảnh, figure và figcaption -->
+          <figure>
+            <img
+              src="anh.PNG"
+              alt="Lớp học lập trình web trực tuyến"
+              width="300"
+            />
+            <figcaption>
+              Hình 1: Không gian học tập sôi nổi của lớp web
+            </figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <!-- 3. Liên kết và danh sách -->
+      <section id="kien-thuc">
+        <h2>Nội dung và Điều kiện</h2>
+        <!-- Liên kết đến tài liệu bên ngoài -->
+        <p>
+          Tham khảo thêm tài liệu chuẩn tại
+          <a href="https://developer.mozilla.org" target="_blank"
+            >MDN Web Docs</a
+          >.
+        </p>
+
+        <h4>Kiến thức sẽ học (Danh sách không thứ tự - ul):</h4>
+        <ul>
+          <li>HTML5 Semantic Tags</li>
+          <li>CSS3 Flexbox và Grid</li>
+          <li>JavaScript cơ bản và DOM</li>
+        </ul>
+
+        <h4>Các bước tham gia (Danh sách có thứ tự - ol):</h4>
+        <ol>
+          <li>Đăng ký thông tin qua biểu mẫu bên dưới.</li>
+          <li>Nhận lịch học và tài liệu qua email.</li>
+          <li>Tham gia buổi khai giảng trực tuyến.</li>
+        </ol>
+      </section>
+
+      <!-- 4. Lịch học (Bảng dữ liệu) -->
+      <section id="lich-hoc">
+        <h2>Lịch Trình Học Tập</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <thead>
+            <tr>
+              <th>Buổi</th>
+              <th>Nội dung</th>
+              <th>Thời lượng</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Buổi 1</td>
+              <td>Giới thiệu HTML5 và các thẻ cơ bản</td>
+              <td>3 giờ</td>
+            </tr>
+            <tr>
+              <td>Buổi 2</td>
+              <td>Định dạng giao diện với CSS3</td>
+              <td>3 giờ</td>
+            </tr>
+            <tr>
+              <td>Buổi 3</td>
+              <td>Tương tác trang web với JavaScript</td>
+              <td>3 giờ</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2"><strong>Tổng thời lượng khóa học</strong></td>
+              <td><strong>9 giờ</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <!-- 5. Form đăng ký -->
+      <section id="dang-ky">
+        <h2>Đăng Ký Tham Gia</h2>
+        <form action="#" method="POST">
+          <fieldset>
+            <legend>Thông tin học viên</legend>
+
+            <p>
+              <label for="fullname">Họ và tên (bắt buộc):</label><br />
+              <input type="text" id="fullname" name="fullname" required />
+            </p>
+
+            <p>
+              <label for="email">Email (bắt buộc):</label><br />
+              <input type="email" id="email" name="email" required />
+            </p>
+
+            <p>
+              <label for="level">Trình độ hiện tại:</label><br />
+              <select id="level" name="level">
+                <option value="beginner">Mới bắt đầu</option>
+                <option value="intermediate">Đã biết sơ qua</option>
+                <option value="advanced">Đã có kinh nghiệm</option>
+              </select>
+            </p>
+
+            <p>
+              <label>Chọn ca học:</label><br />
+              <input
+                type="radio"
+                id="shift1"
+                name="study_shift"
+                value="sang"
+                checked
+              />
+              <label for="shift1">Ca sáng</label>
+
+              <input
+                type="radio"
+                id="shift2"
+                name="study_shift"
+                value="chieu"
+              />
+              <label for="shift2">Ca chiều</label>
+
+              <input type="radio" id="shift3" name="study_shift" value="toi" />
+              <label for="shift3">Ca tối</label>
+            </p>
+
+            <p>
+              <input
+                type="checkbox"
+                id="practical"
+                name="practical"
+                value="yes"
+              />
+              <label for="practical"
+                >Đăng ký tham gia các buổi thực hành thêm</label
+              >
+            </p>
+
+            <p>
+              <label for="notes">Ghi chú thêm:</label><br />
+              <textarea id="notes" name="notes" rows="4" cols="30"></textarea>
+            </p>
+
+            <p>
+              <button type="submit">Gửi đăng ký</button>
+            </p>
+          </fieldset>
+        </form>
+      </section>
+
+      <!-- 6. Block / Inline & Comment -->
+      <section>
+        <h2>Quan sát Block và Inline</h2>
+        <!-- Hai thẻ div (phần tử block - chiếm trọn dòng, tự xuống dòng) -->
+        <div style="background-color: #f2f2f2; padding: 5px">
+          Đây là khối div thứ nhất (Phần tử Block).
+        </div>
+        <div style="background-color: #e2e2e2; padding: 5px">
+          Đây là khối div thứ hai (Phần tử Block).
+        </div>
+
+        <!-- Hai thẻ span (phần tử inline - nằm trên cùng một dòng) -->
+        <p>
+          <span style="color: red">Đây là đoạn span thứ nhất (Inline),</span>
+          <span style="color: blue"
+            >còn đây là đoạn span thứ hai đứng liền kề trên cùng một dòng.</span
+          >
+        </p>
+
+        <!-- HTML Comment ghi nhận xét ngắn -->
+        <!-- Nhận xét: Thẻ div tạo khối bao phủ toàn bộ chiều rộng, trong khi thẻ span chỉ chiếm độ rộng vừa đủ nội dung bên trong. -->
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Lớp Học Web HaUI. Bản quyền thuộc về học viên.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Của Lớp Học Web</title>
+  </head>
+  <body>
+    <header>
+      <h1>KHOÁ HỌC LẬP TRÌNH WEB CƠ BẢN</h1>
+      <nav>
+        <ul>
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="#kien-thuc">Kiến thức</a></li>
+          <li><a href="#lich-hoc">Lịch học</a></li>
+          <li><a href="#dang-ky">Đăng ký</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="gioi-thieu">
+        <h2>Giới thiệu về lớp học</h2>
+        <article>
+          <h3>Chào mừng các bạn đến với lớp học web</h3>
+          <p>
+            Khoá học này sẽ cung cấp cho bạn những kiến thức
+            <strong>nền tảng vững chắc nhất</strong> về thiết kế web. Chúng ta
+            sẽ cùng nhau chinh phục những bước <em>cơ bản nhất</em> cho đến khi
+            hoàn thiện 1 trang web chuyên nghiệp.
+          </p>
+
+          <p>
+            Hãy <mark>ghi nhớ</mark> rằng thực hành thường xuyên là chìa khoá
+            của sự thành công!
+          </p>
+
+          <figure>
+            <img
+              src="./anh.png"
+              alt="Lớp học lập trình web trực tuyến"
+              width="300"
+            />
+            <figcaption>
+              Hình 1: Không gian học tập sôi nổi của lớp web
+            </figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section id="kien-thuc">
+        <h2>Nội dung và Điều kiện</h2>
+        <p>
+          Tham khảo tài liệu chuẩn tại group lớp HIT WEB PRIVATE
+          <a
+            href="https://www.facebook.com/groups/1098762829414831"
+            target="_blank"
+            >Anh Thiên Bảo và anh Phước sẽ giúp bạn trở thành vua dev :))</a
+          >
+        </p>
+
+        <h4>Kiến thức sẽ học (Danh sách ko thứ tự - ul):</h4>
+        <ul>
+          <li>HTML5 Thẻ cơ bản</li>
+          <li>CSS3</li>
+          <li>JS cơ bản</li>
+        </ul>
+
+        <h4>Các bước tham gia (Danh sách có thứ tự - ol):</h4>
+        <ol>
+          <li>Đăng ký theo biểu mẫu bên dưới.</li>
+          <li>Nhận lịch học và tài liệu qua email.</li>
+          <li>Tham gia buổi khai giảng trực tuyến.</li>
+        </ol>
+      </section>
+
+      <section id="lich-hoc">
+        <h2>Lộ trình học tập</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <thead>
+            <tr>
+              <th>Buổi</th>
+              <th>Nội dung</th>
+              <th>Thời lượng</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Buổi 1</td>
+              <td>HTML cơ bản</td>
+              <td>3 giờ</td>
+            </tr>
+            <tr>
+              <td>Buổi 2</td>
+              <td>CSS cơ bản</td>
+              <td>3 giờ</td>
+            </tr>
+            <tr>
+              <td>Buổi 3</td>
+              <td>JavaScript cơ bản</td>
+              <td>3 giờ</td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <th colspan="2">Tổng thời lượng</th>
+              <td>9 giờ</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="dang-ky">
+        <h2>Đăng Ký Khóa Học</h2>
+        <form action="#" method="POST">
+          <fieldset>
+            <legend>Thông tin học viên</legend>
+
+            <p>
+              <label for="fullname">Họ và tên (bắt buộc):</label><br />
+              <input type="text" id="fullname" name="fullname" required />
+            </p>
+
+            <p>
+              <label for="email">Email (bắt buộc):</label><br />
+              <input type="email" id="email" name="email" required />
+            </p>
+
+            <p>
+              <label for="level">Chọn trình độ:</label><br />
+              <select id="level" name="level">
+                <option value="beginner">Mới bắt đầu</option>
+                <option value="intermediate">Đã biết sơ qua</option>
+              </select>
+            </p>
+
+            <p>
+              <label>Chọn ca học:</label><br />
+              <input
+                type="radio"
+                id="shift1"
+                name="study_shift"
+                value="sang"
+                checked
+              />
+              <label for="shift1">Ca sáng</label>
+
+              <input type="radio" id="shift2" name="study_shift" value="toi" />
+              <label for="shift2">Ca tối</label>
+            </p>
+
+            <p>
+              <input
+                type="checkbox"
+                id="practice"
+                name="practice"
+                value="yes"
+              />
+              <label for="practice">Đăng ký tham gia thực hành thêm</label>
+            </p>
+
+            <p>
+              <label for="notes">Ghi chú:</label><br />
+              <textarea id="notes" name="notes" rows="3" cols="30"></textarea>
+            </p>
+
+            <p>
+              <button type="submit">Gửi đăng ký</button>
+            </p>
+          </fieldset>
+        </form>
+      </section>
+
+      <section>
+        <h2>Khảo sát Block và Inline</h2>
+        <div style="background-color: #f0f0f0; padding: 5px">
+          Thẻ div thứ nhất (Block)
+        </div>
+        <div style="background-color: #e0e0e0; padding: 5px">
+          Thẻ div thứ hai (Block)
+        </div>
+
+        <p>
+          <span style="color: red">Đoạn span thứ nhất (Inline),</span>
+          <span style="color: blue"
+            >đoạn span thứ hai đứng liền dòng (Inline).</span
+          >
+        </p>
+
+        <!-- Nhận xét: Thẻ div chiếm trọn dòng và tự động xuống hàng mới, trong khi thẻ span chỉ chiếm độ rộng vừa đủ theo nội dung và nằm trên cùng một dòng. -->
+      </section>
+    </main>
+
+    <aside>
+      <h3>Thông báo</h3>
+      <p>Chuẩn bị máy tính cài sẵn Visual Studio Code cho buổi thực hành.</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2026 Lớp học Web HaUI. Bản quyền thuộc về học viên.</p>
+    </footer>
+  </body>
+</html>
