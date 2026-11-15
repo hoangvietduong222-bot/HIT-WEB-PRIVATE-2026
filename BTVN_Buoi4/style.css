@@ -1,0 +1,421 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Khung chứa căn giữa trang */
+.box {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* 1. MENU TRÊN CÙNG */
+.header {
+  position: fixed;
+  top: 20px;
+  width: 100%;
+  z-index: 100;
+  padding: 0 20px;
+}
+
+.menu-bar {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: rgba(25, 32, 36, 0.85);
+  border-radius: 50px;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc để các mục thẳng hàng tuyệt đối */
+  gap: 22px;
+}
+
+.menu > li > a {
+  color: #ccc;
+  font-size: 14px;
+  display: inline-block;
+  padding: 8px 0; /* Áp dụng vùng đệm đồng đều cho tất cả mục menu */
+}
+
+.menu > li > a:hover,
+.menu > li > a.active {
+  color: white;
+}
+
+/* Menu cha - Menu con (Cấp 2) */
+.cha {
+  position: relative;
+}
+
+.con {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  padding: 10px 0;
+  z-index: 999;
+}
+
+.con li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  color: #333;
+  font-size: 14px;
+}
+
+.con li a:hover {
+  background-color: #f8f9fa;
+  color: #0088a9;
+}
+
+.cha:hover > .con {
+  display: block;
+}
+
+/* Menu cấp 3 (Deep Dropdown) */
+.cha-cap-2 {
+  position: relative;
+}
+
+.chau {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 100%;
+  background-color: white;
+  min-width: 190px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  padding: 10px 0;
+}
+
+.cha-cap-2:hover > .chau {
+  display: block;
+}
+
+.btn {
+  background-color: #0088a9;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+/* 2. BANNER ĐẦU TRANG */
+.banner {
+  height: 450px;
+  background-image:
+    linear-gradient(rgba(15, 25, 30, 0.55), rgba(15, 25, 30, 0.55)),
+    url("https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding-top: 60px;
+}
+
+.banner-text {
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.banner-text h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.duong-dan {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.duong-dan a {
+  color: #00a8cc;
+}
+
+/* 3. BA THẺ THÔNG TIN */
+.info-section {
+  padding: 60px 0;
+}
+
+.row-3 {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  background-color: #e6f4f7;
+  color: #0088a9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #143642;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* 4. BẢN ĐỒ & FORM ĐÈ LÊN */
+.map-section {
+  padding-bottom: 80px;
+}
+
+.form-box {
+  background: white;
+  max-width: 850px;
+  margin: -130px auto 0;
+  position: relative;
+  padding: 45px 50px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-box h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #143642;
+}
+
+.line {
+  width: 50px;
+  height: 3px;
+  background-color: #0088a9;
+  margin: 10px auto 30px;
+}
+
+.row-2 {
+  display: flex;
+  gap: 20px;
+}
+
+.row-2 .input-item {
+  flex: 1;
+}
+
+.input-item {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-item i {
+  position: absolute;
+  left: 15px;
+  top: 14px;
+  color: #888;
+}
+
+.input-item input,
+.input-item textarea {
+  width: 100%;
+  padding: 12px 15px 12px 42px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.center {
+  text-align: center;
+}
+
+.btn-send {
+  background-color: #0088a9;
+  color: white;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* 5. CHÂN TRANG (FOOTER) */
+.footer {
+  background-color: #061317;
+  color: white;
+}
+
+.newsletter {
+  padding: 50px 0;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+.newsletter h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.newsletter p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.sub-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  background: #1a262b;
+  border-radius: 50px;
+  padding: 5px;
+}
+
+.sub-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  outline: none;
+}
+
+.sub-form button {
+  background-color: #0088a9;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.footer-body {
+  padding: 50px 0;
+}
+
+.row-4 {
+  display: flex;
+  gap: 30px;
+}
+
+.col {
+  flex: 1;
+}
+
+.col h2 {
+  margin-bottom: 15px;
+}
+
+.col h4 {
+  margin-bottom: 15px;
+}
+
+.col p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.col ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.col ul li i {
+  color: #0088a9;
+  font-size: 12px;
+}
+
+.col ul li a {
+  color: #ccc;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.social a {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #444;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.footer-end {
+  border-top: 1px solid #222;
+  padding: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.footer-end a {
+  color: #0088a9;
+}
+
+.top-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  background-color: #0088a9;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
