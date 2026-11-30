@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Yêu cầu 1: Viewport cho Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website - Responsive Web</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 1. THANH THÔNG BÁO VÀNG -->
+    <div class="top-note">
+      <p>Resize the browser window to see the responsive effect.</p>
+    </div>
+
+    <!-- 2. HEADER -->
+    <header class="header">
+      <div class="container">
+        <h1 class="site-title">My Website</h1>
+        <p class="site-subtitle">With a <strong>flexible</strong> layout.</p>
+      </div>
+    </header>
+
+    <!-- 3. THANH ĐIỀU HƯỚNG (Flexbox cụm 1) -->
+    <nav class="navbar">
+      <div class="container nav-list">
+        <a href="#">Link</a>
+        <a href="#">Link</a>
+        <a href="#">Link</a>
+        <a href="#">Link</a>
+      </div>
+    </nav>
+
+    <!-- 4. THÂN TRANG CHÍNH -->
+    <div class="container main-layout">
+      <!-- CỘT TRÁI: ABOUT ME -->
+      <aside class="sidebar">
+        <h2>About Me</h2>
+        <p class="sub-label">Photo of me:</p>
+        <div class="fake-img img-lg">Image</div>
+        <p class="text-block">
+          Some text about me in culpa qui officia deserunt mollit anim..
+        </p>
+
+        <h3>More Text</h3>
+        <p class="text-block">Lorem ipsum dolor sit ame.</p>
+
+        <!-- Khu vực Grid 1: Các ô ảnh nhỏ thay đổi số cột theo màn hình -->
+        <div class="gallery-grid">
+          <div class="grid-card">
+            <div class="fake-img img-sm">Image</div>
+          </div>
+          <div class="grid-card">
+            <div class="fake-img img-sm">Image</div>
+          </div>
+          <div class="grid-card">
+            <div class="fake-img img-sm">Image</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- CỘT PHẢI: NỘI DUNG BÀI VIẾT -->
+      <main class="content">
+        <article class="post">
+          <h2>TITLE HEADING</h2>
+          <p class="sub-label">Title description, Oct 7, 2025</p>
+          <div class="fake-img img-lg">Image</div>
+          <p class="text-block">Some text..</p>
+          <p class="text-block">
+            Sunt in culpa qui officia deserunt mollit anim id est laborum
+            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco.
+          </p>
+        </article>
+
+        <article class="post">
+          <h2>TITLE HEADING</h2>
+          <p class="sub-label">Title description, Sep 2, 2025</p>
+          <div class="fake-img img-lg">Image</div>
+          <p class="text-block">Some text..</p>
+          <p class="text-block">
+            Sunt in culpa qui officia deserunt mollit anim id est laborum
+            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco.
+          </p>
+        </article>
+
+        <!-- Khu vực Grid 2: Danh sách thẻ bài viết nổi bật (Yêu cầu 3 & 4) -->
+        <section class="featured-section">
+          <h3>Featured Cards</h3>
+          <div class="cards-grid">
+            <div class="card">
+              <div class="fake-img img-sm">Image</div>
+              <div class="card-body">
+                <h4>Card Title 1</h4>
+                <p>
+                  Sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="fake-img img-sm">Image</div>
+              <div class="card-body">
+                <h4>Card Title 2</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore.
+                </p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="fake-img img-sm">Image</div>
+              <div class="card-body">
+                <h4>Card Title 3</h4>
+                <p>
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- 5. FOOTER (Flexbox cụm 2) -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <h2>Footer</h2>
+      </div>
+    </footer>
+  </body>
+</html>

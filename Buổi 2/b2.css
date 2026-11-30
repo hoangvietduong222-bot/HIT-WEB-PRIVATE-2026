@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+}
+
+.content .ask {
+  text-align: left;
+}
+
+.request {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}

@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: aqua;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  text-decoration: none;
+  text-justify: auto; /*  căn thẳng dòng chữ */
+  color: rgb(13, 119, 211);
+}
+
+h2 {
+  background-color: red;
+}

@@ -1,0 +1,11 @@
+﻿NGUỒN ẢNH
+Trang demo Tour · https://bootstrapmade.com/content/demo/Tour/destination-details.html
+Các tệp dùng đúng tên ảnh trong bản demo.
+
+destination-12.webp · https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-12.webp
+destination-15.webp · https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-15.webp
+destination-18.webp · https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-18.webp
+destination-3.webp · https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-3.webp
+destination-7.webp · https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-7.webp
+destination-9.webp · https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-9.webp
+showcase-8.webp · https://bootstrapmade.com/content/demo/Tour/assets/img/travel/showcase-8.webp
